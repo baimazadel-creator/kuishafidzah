@@ -1,2 +1,2 @@
-# KUIS_KHUSUS_HAFIDZAH
+# kuishafidzah
 solusi karna dia malas belajar
